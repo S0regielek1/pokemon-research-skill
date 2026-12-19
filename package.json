@@ -1,0 +1,8 @@
+{
+  "name": "pokemon-research",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "htmlparser2": "12.0.0" },
+  "scripts": { "test": "node --test scripts/*.test.mjs" }
+}
